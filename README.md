@@ -1,6 +1,6 @@
 **Nandana Boby cs3 Writing, gaming**
 This is diff test
-Hi, I wanna start anew
+Hi, I wanna start
 
 Nandana Boby
 s5 cs3
